@@ -1,0 +1,43 @@
+The NeuroInsight project has been fully created at C:\project\other\moneesh\neuroinsight\.
+
+  What was built (36 files):
+
+  ┌─────────────┬─────────────────────────────────────────────────────────────────────────────┐
+  │    Layer    │                                    Files                                    │
+  ├─────────────┼─────────────────────────────────────────────────────────────────────────────┤
+  │ Data        │ data/train.csv (1600 samples), data/test.csv (400 samples), 49 columns each │
+  ├─────────────┼─────────────────────────────────────────────────────────────────────────────┤
+  │ Modules     │ Initial Screening, Caretaker Assessment, Cognitive, Behavioral Observation  │
+  ├─────────────┼─────────────────────────────────────────────────────────────────────────────┤
+  │ ML Pipeline │ All 5 models (LR, RF, SVM, GBM, LightGBM), SHAP, evaluation, prediction     │
+  ├─────────────┼─────────────────────────────────────────────────────────────────────────────┤
+  │ Backend     │ Flask API with 10+ endpoints                                                │
+  ├─────────────┼─────────────────────────────────────────────────────────────────────────────┤
+  │ Frontend    │ 3 HTML pages + CSS + Chart.js visualizations                                │
+  ├─────────────┼─────────────────────────────────────────────────────────────────────────────┤
+  │ Tests       │ 40+ unit tests across 7 test classes                                        │
+  └─────────────┴─────────────────────────────────────────────────────────────────────────────┘
+
+  Quick Start:
+
+  cd C:\project\other\moneesh\neuroinsight
+
+  # Install dependencies
+  pip install -r requirements.txt
+
+  # Train all models (LightGBM target: ~87% accuracy)
+  python run.py --train
+
+  # Run evaluation + generate plots
+  python run.py --evaluate
+
+  # Start the web server
+  python run.py --serve
+  # → Open http://localhost:5000
+
+  Full Pipeline:
+
+  python run.py --all --serve   # generates data + trains + evaluates + serves
+
+  The CSV datasets are already generated. LightGBM is the final model with 5-fold CV, SHAP explanations, multi-class ROC
+   curves, and a 4-step clinical assessment UI.
